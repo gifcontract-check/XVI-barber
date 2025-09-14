@@ -29,12 +29,12 @@ export function Header() {
   };
 
   const NavLinks = ({ className }: { className?: string }) => (
-    <nav className={cn("flex items-center gap-6 text-sm font-medium", className)}>
+    <nav className={cn("flex items-center gap-8 text-sm font-medium uppercase tracking-wider", className)}>
       {NAV_LINKS.map((link) => (
         <button
           key={link.href}
           onClick={() => scrollToSection(link.href)}
-          className="transition-colors hover:text-primary"
+          className="transition-colors hover:text-primary pb-1 border-b-2 border-transparent hover:border-primary"
         >
           {link.label}
         </button>
@@ -51,18 +51,18 @@ export function Header() {
           : "bg-transparent"
       )}
     >
-      <div className="container flex h-16 items-center justify-between">
+      <div className="container flex h-20 items-center justify-between">
         <Link href="/" className="flex items-center gap-2" aria-label="Accueil">
-          <Scissors className="h-6 w-6 text-primary" />
-          <span className="font-bold uppercase tracking-wider">
+          <Scissors className="h-8 w-8 text-primary" />
+          <span className="text-xl font-bold uppercase tracking-wider font-headline">
             {BUSINESS_INFO.name}
           </span>
         </Link>
         <div className="hidden md:flex items-center gap-8">
           <NavLinks />
-          <Button asChild>
+          <Button asChild variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground rounded-full">
             <Link href={BUSINESS_INFO.booking_url} target="_blank" rel="noopener noreferrer">
-              Réserver maintenant
+              Réserver
             </Link>
           </Button>
         </div>
@@ -74,17 +74,17 @@ export function Header() {
                 <span className="sr-only">Ouvrir le menu</span>
               </Button>
             </SheetTrigger>
-            <SheetContent side="right" className="w-[300px] sm:w-[400px]">
+            <SheetContent side="right" className="w-[300px] sm:w-[400px] bg-background">
               <div className="flex flex-col h-full">
                 <div className="flex items-center gap-2 p-4 border-b">
                    <Scissors className="h-6 w-6 text-primary" />
                    <span className="font-bold uppercase tracking-wider">{BUSINESS_INFO.name}</span>
                 </div>
-                <NavLinks className="flex-col items-start gap-4 p-4 text-lg"/>
+                <NavLinks className="flex-col items-start gap-6 p-4 text-lg"/>
                 <div className="mt-auto p-4 border-t">
-                  <Button asChild className="w-full">
+                  <Button asChild className="w-full" variant="outline">
                     <Link href={BUSINESS_INFO.booking_url} target="_blank" rel="noopener noreferrer">
-                      Réserver maintenant
+                      Réserver
                     </Link>
                   </Button>
                 </div>
