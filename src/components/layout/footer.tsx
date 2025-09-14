@@ -10,7 +10,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
           <div className="md:col-span-1">
             <Link href="/" className="flex items-center" aria-label="Accueil">
-               <Image src="/logo.png" alt="XVI Barber Lens Logo" width={120} height={120} />
+               <Image src="/logo.png" alt="XVI Barber Lens Logo" width={120} height={120} className="invert" />
             </Link>
              <div className="flex justify-start gap-4 mt-6">
               {BUSINESS_INFO.socials.map((social) => (
