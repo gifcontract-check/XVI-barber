@@ -1,13 +1,5 @@
-import {
-  Card,
-  CardContent,
-  CardFooter,
-  CardHeader,
-  CardTitle,
-} from "@/components/ui/card";
 import { Heading } from "@/components/ui/heading";
 import { SERVICES } from "@/lib/constants";
-import { Scissors } from "lucide-react";
 
 export function Services() {
   return (
@@ -16,24 +8,15 @@ export function Services() {
         <Heading description="Découvrez nos prestations de qualité pour un style impeccable.">
           Nos Prestations
         </Heading>
-        <div className="mt-12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div className="mt-12 max-w-4xl mx-auto space-y-8">
           {SERVICES.map((service, index) => (
-            <Card key={index} className="flex flex-col transform hover:-translate-y-2 transition-transform duration-300">
-              <CardHeader>
-                <div className="flex items-center gap-4">
-                  <div className="bg-primary/10 p-3 rounded-full">
-                    <Scissors className="h-6 w-6 text-primary"/>
-                  </div>
-                  <CardTitle className="text-xl">{service.title}</CardTitle>
-                </div>
-              </CardHeader>
-              <CardContent className="flex-grow">
-                <p className="text-muted-foreground">{service.description}</p>
-              </CardContent>
-              <CardFooter>
-                <p className="text-lg font-semibold text-primary">{service.price}</p>
-              </CardFooter>
-            </Card>
+            <div key={index} className="flex flex-col md:flex-row justify-between items-start md:items-center p-6 border rounded-lg bg-background hover:shadow-md transition-shadow">
+              <div>
+                <h3 className="text-xl font-bold font-headline">{service.title}</h3>
+                <p className="text-muted-foreground mt-1 max-w-md">{service.description}</p>
+              </div>
+              <p className="text-lg font-bold text-primary mt-4 md:mt-0 md:ml-6 shrink-0">{service.price}</p>
+            </div>
           ))}
         </div>
       </div>

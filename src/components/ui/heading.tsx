@@ -16,7 +16,7 @@ export function Heading({
 }: HeadingProps) {
   return (
     <div className={cn("text-center space-y-3", className)}>
-      <Comp className="text-3xl font-bold tracking-tight text-foreground sm:text-4xl md:text-5xl font-headline uppercase">
+      <Comp className="text-4xl sm:text-5xl font-bold tracking-tight text-foreground font-headline">
         {children}
       </Comp>
       {description && (

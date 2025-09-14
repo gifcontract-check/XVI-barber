@@ -1,7 +1,6 @@
 import {
   Card,
-  CardContent,
-  CardHeader
+  CardContent
 } from "@/components/ui/card";
 import {
   Carousel,
@@ -12,7 +11,7 @@ import {
 } from "@/components/ui/carousel";
 import { Heading } from "@/components/ui/heading";
 import { TESTIMONIALS } from "@/lib/constants";
-import { Quote } from "lucide-react";
+import { Star } from "lucide-react";
 
 export function Testimonials() {
   return (
@@ -26,21 +25,25 @@ export function Testimonials() {
             align: "start",
             loop: true,
           }}
-          className="w-full max-w-4xl mx-auto mt-12"
+          className="w-full max-w-6xl mx-auto mt-12"
         >
           <CarouselContent>
             {TESTIMONIALS.map((testimonial, index) => (
               <CarouselItem key={index} className="md:basis-1/2 lg:basis-1/3">
-                <div className="p-1">
-                  <Card className="h-full flex flex-col">
-                    <CardHeader>
-                      <Quote className="h-8 w-8 text-primary" />
-                    </CardHeader>
-                    <CardContent className="flex-grow flex flex-col justify-between">
-                      <blockquote className="text-muted-foreground">
+                <div className="p-4">
+                  <Card className="h-full flex flex-col justify-center items-center text-center p-8 bg-background">
+                    <div className="flex gap-1 text-yellow-500 mb-4">
+                      <Star className="w-5 h-5 fill-current" />
+                      <Star className="w-5 h-5 fill-current" />
+                      <Star className="w-5 h-5 fill-current" />
+                      <Star className="w-5 h-5 fill-current" />
+                      <Star className="w-5 h-5 fill-current" />
+                    </div>
+                    <CardContent className="flex-grow flex flex-col justify-center p-0">
+                      <blockquote className="text-muted-foreground italic">
                         "{testimonial.quote}"
                       </blockquote>
-                      <p className="mt-4 font-semibold text-right">- {testimonial.author}</p>
+                      <p className="mt-6 font-bold font-headline text-lg">- {testimonial.author}</p>
                     </CardContent>
                   </Card>
                 </div>
