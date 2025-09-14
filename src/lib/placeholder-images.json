@@ -26,9 +26,9 @@
     },
     {
       "id": "gallery-cut-4",
-      "description": "A classic men's hairstyle.",
-      "imageUrl": "https://picsum.photos/seed/104/500/500",
-      "imageHint": "men fashion"
+      "description": "Close up of some of the products used at the barber shop.",
+      "imageUrl": "https://storage.googleapis.com/gweb-aip-static/app-pro-test-images/barber-products.png",
+      "imageHint": "barber products"
     },
     {
       "id": "gallery-cut-5",
