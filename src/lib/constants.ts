@@ -67,27 +67,30 @@ export const SERVICES = [
 
 export const COLLABORATORS = [
   {
-    name: "Mathis",
-    description: "Maître de la précision, Mathis sculpte chaque coupe avec une rigueur artistique. Son souci du détail transforme une simple coupe en une véritable signature de style.",
-    image: "collaborator-mathis",
+    name: 'Mathis',
+    description:
+      'Maître de la précision, Mathis sculpte chaque coupe avec une rigueur artistique. Son souci du détail transforme une simple coupe en une véritable signature de style.',
+    image: 'collaborator-mathis',
   },
   {
-    name: "Matéo",
-    description: "Spécialiste des tendances, Matéo allie créativité et technique pour des looks modernes. Il sait écouter vos envies pour créer une coiffure qui vous ressemble vraiment.",
-    image: "collaborator-mateo",
+    name: 'Matéo',
+    description:
+      'Spécialiste des tendances, Matéo allie créativité et technique pour des looks modernes. Il sait écouter vos envies pour créer une coiffure qui vous ressemble vraiment.',
+    image: 'collaborator-mateo',
   },
   {
-    name: "Reda",
-    description: "Expert en soins de la barbe et rituels de bien-être, Reda transforme chaque rendez-vous. Il manie le coupe-chou et les huiles avec une dextérité inégalée pour votre confort.",
-    image: "collaborator-reda",
+    name: 'Reda',
+    description:
+      'Expert en soins de la barbe et rituels de bien-être, Reda transforme chaque rendez-vous. Il manie le coupe-chou et les huiles avec une dextérité inégalée pour votre confort.',
+    image: 'collaborator-reda',
   },
   {
-    name: "Sami",
-    description: "Virtuose de la tondeuse et des dégradés, Sami réalise des fondus impeccables. Son énergie et sa bonne humeur vous garantissent un moment aussi agréable que stylé.",
-    image: "collaborator-sami",
+    name: 'Sami',
+    description:
+      'Virtuose de la tondeuse et des dégradés, Sami réalise des fondus impeccables. Son énergie et sa bonne humeur vous garantissent un moment aussi agréable que stylé.',
+    image: 'collaborator-sami',
   },
 ];
-
 
 export const OPENING_HOURS = [
   { day: 'Dimanche', hours: '14:00 – 20:00' },

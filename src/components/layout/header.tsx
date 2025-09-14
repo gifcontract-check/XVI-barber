@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { NAV_LINKS, BUSINESS_INFO } from "@/lib/constants";
 import { cn } from "@/lib/utils";
+import { ThemeToggle } from "../theme-toggle";
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -67,10 +68,11 @@ export function Header() {
                 </SheetTrigger>
                 <SheetContent side="right" className="w-[300px] sm:w-[400px] bg-background">
                 <div className="flex flex-col h-full">
-                    <div className="p-4 border-b">
+                    <div className="p-4 border-b flex justify-between items-center">
                        <Link href="/" className="text-2xl font-headline tracking-tight text-primary" aria-label="Accueil">
                           {BUSINESS_INFO.name}
                         </Link>
+                        <ThemeToggle />
                     </div>
                     <NavLinks className="flex-col items-start gap-6 p-4 text-lg"/>
                     <div className="mt-auto p-4 border-t">
@@ -97,6 +99,7 @@ export function Header() {
                 Réserver
               </Link>
             </Button>
+            <ThemeToggle />
           </div>
         </div>
       </div>
