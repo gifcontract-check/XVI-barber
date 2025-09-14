@@ -19,7 +19,7 @@ export function Gallery() {
         </Heading>
         <div className="mt-12 columns-2 md:columns-3 lg:columns-4 gap-4 space-y-4">
           {galleryImages.map((image) => (
-            <div key={image.id} className="group overflow-hidden rounded-lg block">
+            <div key={image.id} className="group overflow-hidden rounded-lg block border-2 border-transparent hover:border-primary transition-all duration-300">
               <Image
                 src={image.imageUrl}
                 alt={image.description}

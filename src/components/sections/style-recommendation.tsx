@@ -96,7 +96,7 @@ export function StyleRecommendation() {
                         <FormControl>
                           <div className="flex items-center gap-4">
                             <div className="shrink-0">
-                              <div className="h-24 w-24 rounded-full bg-background flex items-center justify-center overflow-hidden">
+                              <div className="h-24 w-24 rounded-full bg-background flex items-center justify-center overflow-hidden border-2 border-primary/50">
                                 {preview ? (
                                   <Image src={preview} alt="Aperçu" width={96} height={96} className="object-cover h-full w-full" />
                                 ) : (
@@ -146,14 +146,14 @@ export function StyleRecommendation() {
 
           <div className="min-h-[300px]">
             {isLoading && (
-              <div className="flex flex-col items-center justify-center text-center h-full p-8 rounded-lg border border-dashed">
+              <div className="flex flex-col items-center justify-center text-center h-full p-8 rounded-lg border border-dashed border-primary/30">
                 <Loader2 className="h-12 w-12 animate-spin text-primary mb-4" />
                 <p className="text-lg font-semibold">Analyse en cours...</p>
                 <p className="text-muted-foreground">Notre IA prépare votre style personnalisé.</p>
               </div>
             )}
             {recommendation && (
-              <Card className="bg-background">
+              <Card className="bg-card border-primary/20">
                 <CardHeader>
                   <CardTitle className="text-primary">Votre Style Personnalisé</CardTitle>
                 </CardHeader>
@@ -170,7 +170,7 @@ export function StyleRecommendation() {
                     <h4 className="font-semibold text-lg">Soins recommandés</h4>
                     <p className="text-muted-foreground">{recommendation.treatmentRecommendation}</p>
                   </div>
-                  <div className="border-t pt-4">
+                  <div className="border-t border-primary/20 pt-4">
                     <h4 className="font-semibold text-lg">Pourquoi ce style ?</h4>
                     <p className="text-muted-foreground">{recommendation.reasoning}</p>
                   </div>

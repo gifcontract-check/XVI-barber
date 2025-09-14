@@ -8,7 +8,7 @@ import { Card, CardContent } from "../ui/card";
 
 export function ContactAndHours() {
   return (
-    <section id="contact" className="py-20 sm:py-28 bg-background">
+    <section id="contact" className="py-20 sm:py-28 bg-secondary">
       <div className="container">
         <Heading description="Une question ? N'hésitez pas à nous contacter.">
           Contact & Horaires
@@ -53,7 +53,7 @@ export function ContactAndHours() {
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
                 title="Carte Google Maps"
-                className="grayscale"
+                className="grayscale invert brightness-75"
               ></iframe>
             </div>
              <div className="mt-12 text-center">
