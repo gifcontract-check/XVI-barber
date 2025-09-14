@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { BUSINESS_INFO, OPENING_HOURS } from "@/lib/constants";
 import { Clock, MapPin, Phone } from "lucide-react";
+import Image from "next/image";
 
 export function Footer() {
   return (
@@ -9,9 +10,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
           <div className="md:col-span-1">
             <Link href="/" className="flex items-center" aria-label="Accueil">
-               <span className="text-2xl font-bold uppercase tracking-widest font-headline text-primary">
-                  {BUSINESS_INFO.name}
-               </span>
+               <Image src="/logo.png" alt="XVI Barber Lens Logo" width={120} height={120} className="dark-logo" />
             </Link>
              <div className="flex justify-start gap-4 mt-6">
               {BUSINESS_INFO.socials.map((social) => (

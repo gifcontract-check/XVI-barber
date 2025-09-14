@@ -7,6 +7,7 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { NAV_LINKS, BUSINESS_INFO } from "@/lib/constants";
 import { cn } from "@/lib/utils";
+import Image from "next/image";
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -56,9 +57,7 @@ export function Header() {
         {/* Mobile Header */}
         <div className="flex md:hidden items-center justify-between w-full">
             <Link href="/" className="flex items-center" aria-label="Accueil">
-               <span className="text-xl font-bold uppercase tracking-widest font-headline text-primary">
-                  {BUSINESS_INFO.name}
-               </span>
+              <Image src="/logo.png" alt="XVI Barber Lens Logo" width={80} height={80} className="dark-logo" />
             </Link>
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
                 <SheetTrigger asChild>
@@ -71,9 +70,7 @@ export function Header() {
                 <div className="flex flex-col h-full">
                     <div className="p-4 border-b">
                        <Link href="/" className="flex items-center" aria-label="Accueil">
-                           <span className="text-xl font-bold uppercase tracking-widest font-headline text-primary">
-                              {BUSINESS_INFO.name}
-                           </span>
+                          <Image src="/logo.png" alt="XVI Barber Lens Logo" width={80} height={80} className="dark-logo" />
                         </Link>
                     </div>
                     <NavLinks className="flex-col items-start gap-6 p-4 text-lg"/>
@@ -92,10 +89,8 @@ export function Header() {
         {/* Desktop Header */}
         <div className="hidden md:flex items-center justify-between w-full">
            <Link href="/" className="flex items-center" aria-label="Accueil">
-             <span className="text-2xl font-bold uppercase tracking-widest font-headline text-primary">
-                {BUSINESS_INFO.name}
-             </span>
-          </Link>
+              <Image src="/logo.png" alt="XVI Barber Lens Logo" width={100} height={100} className="dark-logo" />
+           </Link>
           <div className="flex items-center gap-6">
             <NavLinks />
             <Button asChild size="sm" className="bg-primary text-primary-foreground hover:bg-primary/90 rounded-none px-6">
