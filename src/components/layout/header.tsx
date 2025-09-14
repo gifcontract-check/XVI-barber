@@ -57,7 +57,7 @@ export function Header() {
         {/* Mobile Header */}
         <div className="flex md:hidden items-center justify-between w-full">
             <Link href="/" className="flex items-center" aria-label="Accueil">
-              <Image src="/logo.png" alt="XVI Barber Lens Logo" width={80} height={80} className="dark-logo" />
+              <Image src="/logo.png" alt="XVI Barber Lens Logo" width={80} height={80} />
             </Link>
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
                 <SheetTrigger asChild>
@@ -70,7 +70,7 @@ export function Header() {
                 <div className="flex flex-col h-full">
                     <div className="p-4 border-b">
                        <Link href="/" className="flex items-center" aria-label="Accueil">
-                          <Image src="/logo.png" alt="XVI Barber Lens Logo" width={80} height={80} className="dark-logo" />
+                          <Image src="/logo.png" alt="XVI Barber Lens Logo" width={80} height={80} />
                         </Link>
                     </div>
                     <NavLinks className="flex-col items-start gap-6 p-4 text-lg"/>
@@ -89,7 +89,7 @@ export function Header() {
         {/* Desktop Header */}
         <div className="hidden md:flex items-center justify-between w-full">
            <Link href="/" className="flex items-center" aria-label="Accueil">
-              <Image src="/logo.png" alt="XVI Barber Lens Logo" width={100} height={100} className="dark-logo" />
+              <Image src="/logo.png" alt="XVI Barber Lens Logo" width={100} height={100} />
            </Link>
           <div className="flex items-center gap-6">
             <NavLinks />
