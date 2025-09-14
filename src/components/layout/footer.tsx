@@ -1,7 +1,6 @@
 import Link from "next/link";
 import { BUSINESS_INFO, OPENING_HOURS } from "@/lib/constants";
 import { Clock, Instagram, MapPin, Phone } from "lucide-react";
-import Image from "next/image";
 
 export function Footer() {
   const instagram = BUSINESS_INFO.socials.find(s => s.name === 'Instagram');
@@ -11,8 +10,8 @@ export function Footer() {
       <div className="container py-16 sm:py-20">
         <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
           <div className="md:col-span-1">
-            <Link href="/" className="flex items-center" aria-label="Accueil">
-               <Image src="/logo.png" alt="XVI Barber Lens Logo" width={120} height={120} />
+            <Link href="/" className="text-3xl font-headline tracking-tight text-primary" aria-label="Accueil">
+               {BUSINESS_INFO.name}
             </Link>
           </div>
 

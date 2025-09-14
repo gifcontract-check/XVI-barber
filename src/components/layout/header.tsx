@@ -7,7 +7,6 @@ import { Button } from "@/components/ui/button";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 import { NAV_LINKS, BUSINESS_INFO } from "@/lib/constants";
 import { cn } from "@/lib/utils";
-import Image from "next/image";
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -56,8 +55,8 @@ export function Header() {
       <div className="container flex h-20 items-center justify-between">
         {/* Mobile Header */}
         <div className="flex md:hidden items-center justify-between w-full">
-            <Link href="/" className="flex items-center" aria-label="Accueil">
-              <Image src="/logo.png" alt="XVI Barber Lens Logo" width={80} height={80} className="invert" />
+            <Link href="/" className="text-2xl font-headline tracking-tight text-primary" aria-label="Accueil">
+              {BUSINESS_INFO.name}
             </Link>
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
                 <SheetTrigger asChild>
@@ -69,8 +68,8 @@ export function Header() {
                 <SheetContent side="right" className="w-[300px] sm:w-[400px] bg-background">
                 <div className="flex flex-col h-full">
                     <div className="p-4 border-b">
-                       <Link href="/" className="flex items-center" aria-label="Accueil">
-                          <Image src="/logo.png" alt="XVI Barber Lens Logo" width={80} height={80} className="invert" />
+                       <Link href="/" className="text-2xl font-headline tracking-tight text-primary" aria-label="Accueil">
+                          {BUSINESS_INFO.name}
                         </Link>
                     </div>
                     <NavLinks className="flex-col items-start gap-6 p-4 text-lg"/>
@@ -88,8 +87,8 @@ export function Header() {
 
         {/* Desktop Header */}
         <div className="hidden md:flex items-center justify-between w-full">
-           <Link href="/" className="flex items-center" aria-label="Accueil">
-              <Image src="/logo.png" alt="XVI Barber Lens Logo" width={100} height={100} className="invert" />
+           <Link href="/" className="text-3xl font-headline tracking-tight text-primary" aria-label="Accueil">
+              {BUSINESS_INFO.name}
            </Link>
           <div className="flex items-center gap-6">
             <NavLinks />
