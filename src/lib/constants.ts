@@ -19,7 +19,6 @@ export const NAV_LINKS = [
   { href: "gallery", label: "Galerie" },
   { href: "testimonials", label: "Avis" },
   { href: "contact", label: "Contact" },
-  { href: "contact-form", label: "Message" },
 ];
 
 export const SERVICES = [
