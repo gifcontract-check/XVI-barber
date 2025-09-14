@@ -20,9 +20,9 @@
     },
     {
       "id": "gallery-cut-3",
-      "description": "Before and after of a haircut.",
-      "imageUrl": "https://picsum.photos/seed/103/500/500",
-      "imageHint": "hairstyle"
+      "description": "Interior of the XVI Barber shop.",
+      "imageUrl": "https://storage.googleapis.com/gweb-aip-static/app-pro-test-images/xvi-barber-interior.jpg",
+      "imageHint": "barbershop interior"
     },
     {
       "id": "gallery-cut-4",
