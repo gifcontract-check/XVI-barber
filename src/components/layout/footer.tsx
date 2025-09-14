@@ -43,9 +43,9 @@ export function Footer() {
               </div>
           </div>
         </div>
-        <div className="mt-16 pt-8 border-t border-primary/10 flex flex-col sm:flex-row justify-between items-center text-primary/80 text-sm">
+        <div className="mt-16 pt-8 border-t border-primary/10 flex flex-col sm:flex-row justify-center items-center text-primary/80 text-sm">
            <p>&copy; {new Date().getFullYear()} {BUSINESS_INFO.name}. Tous droits réservés.</p>
-           <div className="flex items-center gap-4 mt-4 sm:mt-0">
+           <div className="flex items-center gap-4 mt-4 sm:mt-0 sm:ml-4">
                 {instagram && (
                     <a href={instagram.url} target="_blank" rel="noopener noreferrer" className="text-primary/80 hover:text-primary transition-colors">
                         <Instagram className="h-6 w-6" />
