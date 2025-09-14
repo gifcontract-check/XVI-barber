@@ -1,3 +1,46 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-barber-shop",
+      "description": "Ambiance of a modern and premium barber shop.",
+      "imageUrl": "https://picsum.photos/seed/100/1920/1080",
+      "imageHint": "barber shop"
+    },
+    {
+      "id": "gallery-cut-1",
+      "description": "A stylish men's haircut.",
+      "imageUrl": "https://picsum.photos/seed/101/500/500",
+      "imageHint": "man haircut"
+    },
+    {
+      "id": "gallery-cut-2",
+      "description": "A man with a well-groomed beard.",
+      "imageUrl": "https://picsum.photos/seed/102/500/500",
+      "imageHint": "man beard"
+    },
+    {
+      "id": "gallery-cut-3",
+      "description": "Before and after of a haircut.",
+      "imageUrl": "https://picsum.photos/seed/103/500/500",
+      "imageHint": "hairstyle"
+    },
+    {
+      "id": "gallery-cut-4",
+      "description": "A classic men's hairstyle.",
+      "imageUrl": "https://picsum.photos/seed/104/500/500",
+      "imageHint": "men fashion"
+    },
+    {
+      "id": "gallery-cut-5",
+      "description": "A creative haircut.",
+      "imageUrl": "https://picsum.photos/seed/105/500/500",
+      "imageHint": "hair design"
+    },
+    {
+      "id": "gallery-cut-6",
+      "description": "Man getting a shave.",
+      "imageUrl": "https://picsum.photos/seed/106/500/500",
+      "imageHint": "barber shave"
+    }
+  ]
 }
