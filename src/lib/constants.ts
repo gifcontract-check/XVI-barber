@@ -16,7 +16,6 @@ export const BUSINESS_INFO = {
 
 export const NAV_LINKS = [
   { href: "services", label: "Prestations" },
-  { href: "ai-stylist", label: "Style AI" },
   { href: "gallery", label: "Galerie" },
   { href: "testimonials", label: "Avis" },
   { href: "contact", label: "Contact" },
