@@ -1,25 +1,21 @@
-import Image from "next/image";
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
-import { PlaceHolderImages } from "@/lib/placeholder-images";
 import { BUSINESS_INFO } from "@/lib/constants";
 import { ArrowRight } from "lucide-react";
 
 export function Hero() {
-  const heroImage = PlaceHolderImages.find((img) => img.id === "hero-barber-shop");
-
   return (
-    <section id="home" className="relative h-screen min-h-[700px] flex items-center">
-      {heroImage && (
-        <Image
-          src={heroImage.imageUrl}
-          alt={heroImage.description}
-          data-ai-hint={heroImage.imageHint}
-          fill
-          priority
-          className="object-cover"
-        />
-      )}
+    <section id="home" className="relative h-screen min-h-[700px] flex items-center overflow-hidden">
+      <video
+        autoPlay
+        loop
+        muted
+        playsInline
+        className="absolute z-0 w-auto min-w-full min-h-full max-w-none left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 object-cover"
+      >
+        <source src="/XVI barber.mov" type="video/mp4" />
+        Votre navigateur ne supporte pas la lecture de vidéos.
+      </video>
       <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-black/60 to-transparent" />
       <div className="container relative z-10 flex flex-col items-start text-left">
         <p className="text-lg md:text-xl text-primary font-semibold tracking-widest uppercase animate-fade-in-down">
