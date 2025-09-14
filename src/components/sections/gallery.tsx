@@ -1,10 +1,6 @@
 import Image from "next/image";
 import { Heading } from "@/components/ui/heading";
 import { PlaceHolderImages } from "@/lib/placeholder-images";
-import { Button } from "../ui/button";
-import Link from "next/link";
-import { BUSINESS_INFO } from "@/lib/constants";
-import { Instagram } from "lucide-react";
 
 export function Gallery() {
   const galleryImages = PlaceHolderImages.filter((img) =>
@@ -30,14 +26,6 @@ export function Gallery() {
               />
             </div>
           ))}
-        </div>
-        <div className="mt-12 text-center">
-            <Button asChild variant="outline" className="border-primary text-primary hover:bg-primary hover:text-primary-foreground rounded-full">
-                <Link href={BUSINESS_INFO.socials.find(s => s.name === 'Instagram')?.url || '#'} target="_blank" rel="noopener noreferrer">
-                    <Instagram className="mr-2 h-5 w-5"/>
-                    Suivez-nous sur Instagram
-                </Link>
-            </Button>
         </div>
       </div>
     </section>
