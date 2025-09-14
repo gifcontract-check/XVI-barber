@@ -8,9 +8,9 @@
     },
     {
       "id": "gallery-cut-1",
-      "description": "A stylish men's haircut.",
-      "imageUrl": "https://picsum.photos/seed/101/500/500",
-      "imageHint": "man haircut"
+      "description": "A barber styling a client's hair in a modern barbershop.",
+      "imageUrl": "https://storage.googleapis.com/gweb-aip-static/app-pro-test-images/barber.jpg",
+      "imageHint": "barber haircut"
     },
     {
       "id": "gallery-cut-2",
