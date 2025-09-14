@@ -8,13 +8,7 @@ export function Footer() {
   return (
     <footer className="bg-secondary text-secondary-foreground border-t border-primary/20">
       <div className="container py-16 sm:py-20">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-12">
-          <div className="md:col-span-1">
-            <Link href="/" className="text-3xl font-headline tracking-tight text-primary" aria-label="Accueil">
-               {BUSINESS_INFO.name}
-            </Link>
-          </div>
-
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
           <div className="space-y-6">
              <div className="flex items-start gap-4">
                 <MapPin className="h-6 w-6 text-primary mt-1 shrink-0" />
