@@ -1,5 +1,3 @@
-import { Facebook, Instagram } from "lucide-react";
-
 export const BUSINESS_INFO = {
   name: "XVI BARBER LENS",
   address: "38 Rue de la Paix, 62300 Lens",
@@ -8,10 +6,7 @@ export const BUSINESS_INFO = {
   whatsapp_link: "https://wa.me/33629906044",
   sms_link: "sms:0629906044",
   booking_url: "https://www.planity.com/xvi-barber-62300-lens",
-  socials: [
-    { name: "Instagram", url: "https://instagram.com", icon: Instagram },
-    { name: "Facebook", url: "https://facebook.com", icon: Facebook },
-  ],
+  socials: [],
 };
 
 export const NAV_LINKS = [
