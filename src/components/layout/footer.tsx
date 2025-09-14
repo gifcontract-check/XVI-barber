@@ -1,9 +1,11 @@
 import Link from "next/link";
 import { BUSINESS_INFO, OPENING_HOURS } from "@/lib/constants";
-import { Clock, MapPin, Phone } from "lucide-react";
+import { Clock, Instagram, MapPin, Phone } from "lucide-react";
 import Image from "next/image";
 
 export function Footer() {
+  const instagram = BUSINESS_INFO.socials.find(s => s.name === 'Instagram');
+
   return (
     <footer className="bg-secondary text-secondary-foreground border-t border-primary/20">
       <div className="container py-16 sm:py-20">
@@ -48,8 +50,16 @@ export function Footer() {
               </div>
           </div>
         </div>
-        <div className="mt-16 pt-8 border-t border-primary/10 text-center text-muted-foreground text-sm">
+        <div className="mt-16 pt-8 border-t border-primary/10 flex flex-col sm:flex-row justify-between items-center text-muted-foreground text-sm">
            <p>&copy; {new Date().getFullYear()} {BUSINESS_INFO.name}. Tous droits réservés.</p>
+           <div className="flex items-center gap-4 mt-4 sm:mt-0">
+                {instagram && (
+                    <a href={instagram.url} target="_blank" rel="noopener noreferrer" className="text-muted-foreground hover:text-primary transition-colors">
+                        <Instagram className="h-6 w-6" />
+                        <span className="sr-only">Instagram</span>
+                    </a>
+                )}
+            </div>
         </div>
       </div>
     </footer>

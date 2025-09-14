@@ -6,7 +6,9 @@ export const BUSINESS_INFO = {
   whatsapp_link: "https://wa.me/33629906044",
   sms_link: "sms:0629906044",
   booking_url: "https://www.planity.com/xvi-barber-62300-lens",
-  socials: [],
+  socials: [
+    { name: 'Instagram', url: 'https://www.instagram.com/xvicut/' },
+  ],
 };
 
 export const NAV_LINKS = [
