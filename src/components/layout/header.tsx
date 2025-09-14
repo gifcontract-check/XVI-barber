@@ -56,11 +56,9 @@ export function Header() {
         {/* Mobile Header */}
         <div className="flex md:hidden items-center justify-between w-full">
             <Link href="/" className="flex items-center" aria-label="Accueil">
-               <div className="border border-primary/50 px-4 py-2">
-                 <span className="text-lg font-bold uppercase tracking-widest font-headline text-foreground">
-                    {BUSINESS_INFO.name}
-                 </span>
-               </div>
+               <span className="text-xl font-bold uppercase tracking-widest font-headline text-primary">
+                  {BUSINESS_INFO.name}
+               </span>
             </Link>
             <Sheet open={isMobileMenuOpen} onOpenChange={setIsMobileMenuOpen}>
                 <SheetTrigger asChild>
@@ -73,11 +71,9 @@ export function Header() {
                 <div className="flex flex-col h-full">
                     <div className="p-4 border-b">
                        <Link href="/" className="flex items-center" aria-label="Accueil">
-                           <div className="border border-primary/50 px-4 py-2">
-                             <span className="text-lg font-bold uppercase tracking-widest font-headline text-foreground">
-                                {BUSINESS_INFO.name}
-                             </span>
-                           </div>
+                           <span className="text-xl font-bold uppercase tracking-widest font-headline text-primary">
+                              {BUSINESS_INFO.name}
+                           </span>
                         </Link>
                     </div>
                     <NavLinks className="flex-col items-start gap-6 p-4 text-lg"/>
@@ -96,11 +92,9 @@ export function Header() {
         {/* Desktop Header */}
         <div className="hidden md:flex items-center justify-between w-full">
            <Link href="/" className="flex items-center" aria-label="Accueil">
-             <div className="border border-primary/50 px-4 py-2">
-               <span className="text-lg font-bold uppercase tracking-widest font-headline text-foreground">
-                  {BUSINESS_INFO.name}
-               </span>
-             </div>
+             <span className="text-2xl font-bold uppercase tracking-widest font-headline text-primary">
+                {BUSINESS_INFO.name}
+             </span>
           </Link>
           <div className="flex items-center gap-6">
             <NavLinks />

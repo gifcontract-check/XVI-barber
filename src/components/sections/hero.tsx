@@ -21,7 +21,7 @@ export function Hero() {
       </div>
       <div className="container relative z-10 flex flex-col items-center">
         <h1 className="text-6xl md:text-8xl lg:text-9xl font-headline font-normal tracking-tight text-primary animate-fade-in-down">
-          XVI Barber
+          XVI BARBER LENS
         </h1>
         <p className="mt-4 text-lg md:text-xl text-white/90 tracking-[0.3em] uppercase animate-fade-in-up" style={{animationDelay: '0.2s'}}>
           L'art du style masculin
