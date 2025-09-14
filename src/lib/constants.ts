@@ -54,8 +54,8 @@ export const SERVICES = [
     description: "Une coupe adaptée pour les plus jeunes, avec patience et savoir-faire.",
   },
   {
-    title: "XVI Pain",
-    description: "Services de coloration et design pour une touche d'originalité.",
+    title: "XVI Paint",
+    description: "La coloration premium qui sublime votre style. Des nuances uniques, des reflets sur-mesure, pour révéler toute votre personnalité.",
   },
 ];
 
