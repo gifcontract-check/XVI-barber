@@ -1,9 +1,9 @@
 import Link from "next/link";
 import { BUSINESS_INFO, OPENING_HOURS } from "@/lib/constants";
 import { Clock, Instagram, MapPin, Phone } from "lucide-react";
+import { TikTokIcon, SnapchatIcon } from "@/components/ui/social-icons";
 
 export function Footer() {
-  const instagram = BUSINESS_INFO.socials.find(s => s.name === 'Instagram');
 
   return (
     <footer className="bg-secondary text-secondary-foreground border-t border-primary/20">
@@ -43,15 +43,24 @@ export function Footer() {
               </div>
           </div>
         </div>
-        <div className="mt-16 pt-8 border-t border-primary/10 flex flex-col sm:flex-row justify-center items-center text-primary/80 text-sm">
-           <p>&copy; {new Date().getFullYear()} {BUSINESS_INFO.name}. Tous droits réservés.</p>
-           <div className="flex items-center gap-4 mt-4 sm:mt-0 sm:ml-4">
-                {instagram && (
-                    <a href={instagram.url} target="_blank" rel="noopener noreferrer" className="text-primary/80 hover:text-primary transition-colors">
+        <div className="mt-16 pt-8 border-t border-primary/10 flex flex-col-reverse sm:flex-row justify-between items-center text-primary/80 text-sm gap-6">
+           <p className="text-center sm:text-left">&copy; {new Date().getFullYear()} {BUSINESS_INFO.name}. Tous droits réservés.</p>
+           <div className="flex flex-col items-center sm:items-end gap-2">
+                <p className="font-semibold text-primary">Nous suivre :</p>
+                <div className="flex items-center gap-4">
+                    <a href="https://www.instagram.com/xvicut/" target="_blank" rel="noopener noreferrer" className="text-primary/80 hover:text-primary transition-colors">
                         <Instagram className="h-6 w-6" />
                         <span className="sr-only">Instagram</span>
                     </a>
-                )}
+                    <a href="https://www.tiktok.com/@xvibarber62" target="_blank" rel="noopener noreferrer" className="text-primary/80 hover:text-primary transition-colors">
+                        <TikTokIcon className="h-6 w-6" />
+                        <span className="sr-only">TikTok</span>
+                    </a>
+                    <a href="https://www.snapchat.com/add/xvibarber" target="_blank" rel="noopener noreferrer" className="text-primary/80 hover:text-primary transition-colors">
+                        <SnapchatIcon className="h-6 w-6" />
+                        <span className="sr-only">Snapchat</span>
+                    </a>
+                </div>
             </div>
         </div>
       </div>
