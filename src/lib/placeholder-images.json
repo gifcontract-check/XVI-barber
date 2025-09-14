@@ -41,6 +41,30 @@
       "description": "Man getting a shave.",
       "imageUrl": "https://picsum.photos/seed/106/500/500",
       "imageHint": "barber shave"
+    },
+    {
+      "id": "collaborator-mathis",
+      "description": "Portrait of Mathis, a skilled barber.",
+      "imageUrl": "https://picsum.photos/seed/201/500/500",
+      "imageHint": "barber portrait"
+    },
+    {
+      "id": "collaborator-mateo",
+      "description": "Portrait of Matéo, a creative barber.",
+      "imageUrl": "https://picsum.photos/seed/202/500/500",
+      "imageHint": "barber portrait"
+    },
+    {
+      "id": "collaborator-reda",
+      "description": "Portrait of Reda, a beard specialist.",
+      "imageUrl": "https://picsum.photos/seed/203/500/500",
+      "imageHint": "barber portrait"
+    },
+    {
+      "id": "collaborator-sami",
+      "description": "Portrait of Sami, a friendly barber.",
+      "imageUrl": "https://picsum.photos/seed/204/500/500",
+      "imageHint": "barber portrait"
     }
   ]
 }
