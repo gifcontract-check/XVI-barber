@@ -1,7 +1,8 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { BUSINESS_INFO } from "@/lib/constants";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, Instagram } from "lucide-react";
+import { TikTokIcon, SnapchatIcon } from "@/components/ui/social-icons";
 
 export function Hero() {
   return (
@@ -32,6 +33,20 @@ export function Hero() {
             <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
           </Link>
         </Button>
+        <div className="mt-8 flex items-center gap-6 animate-fade-in-up" style={{ animationDelay: '0.6s' }}>
+            <a href="https://www.instagram.com/xvicut/" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-all duration-300 transform hover:scale-110">
+                <Instagram className="h-8 w-8" />
+                <span className="sr-only">Instagram</span>
+            </a>
+            <a href="https://www.tiktok.com/@xvibarber62" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-all duration-300 transform hover:scale-110">
+                <TikTokIcon className="h-8 w-8" />
+                <span className="sr-only">TikTok</span>
+            </a>
+            <a href="https://www.snapchat.com/add/xvibarber" target="_blank" rel="noopener noreferrer" className="text-white/80 hover:text-white transition-all duration-300 transform hover:scale-110">
+                <SnapchatIcon className="h-8 w-8" />
+                <span className="sr-only">Snapchat</span>
+            </a>
+        </div>
       </div>
     </section>
   );
