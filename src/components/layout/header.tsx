@@ -34,7 +34,7 @@ export function Header() {
         <button
           key={link.href}
           onClick={() => scrollToSection(link.href)}
-          className="relative group transition-colors pb-1.5"
+          className="relative group transition-colors pb-1.5 text-foreground/80 hover:text-foreground"
         >
           <span>{link.label}</span>
           <span className="absolute bottom-0 left-0 w-0 h-0.5 bg-primary transition-all duration-300 ease-out group-hover:w-full"></span>
@@ -61,7 +61,7 @@ export function Header() {
         </Link>
         <div className="hidden md:flex items-center gap-8">
           <NavLinks />
-          <Button asChild className="rounded-full bg-primary text-primary-foreground hover:bg-primary/90 transition-all duration-300 transform hover:scale-105">
+          <Button asChild variant="outline" className="rounded-full border-primary text-primary hover:bg-primary hover:text-primary-foreground transition-all duration-300 transform hover:scale-105">
             <Link href={BUSINESS_INFO.booking_url} target="_blank" rel="noopener noreferrer">
               Réserver
             </Link>
