@@ -26,7 +26,7 @@ export function Footer() {
               </div>
           </div>
 
-          <div className="md:col-span-2">
+          <div>
              <div className="flex items-start gap-4">
                 <Clock className="h-6 w-6 text-primary mt-1 shrink-0" />
                  <div>
@@ -42,26 +42,27 @@ export function Footer() {
                  </div>
               </div>
           </div>
-        </div>
-        <div className="mt-16 pt-8 border-t border-primary/10 flex flex-col-reverse sm:flex-row justify-between items-center text-primary/80 text-sm gap-6">
-           <p className="text-center sm:text-left">&copy; {new Date().getFullYear()} {BUSINESS_INFO.name}. Tous droits réservés.</p>
-           <div className="flex flex-col items-center sm:items-end gap-2">
-                <p className="font-semibold text-primary">Nous suivre :</p>
-                <div className="flex items-center gap-4">
-                    <a href="https://www.instagram.com/xvicut/" target="_blank" rel="noopener noreferrer" className="text-primary/80 hover:text-primary transition-colors">
-                        <Instagram className="h-6 w-6" />
-                        <span className="sr-only">Instagram</span>
-                    </a>
-                    <a href="https://www.tiktok.com/@xvibarber62" target="_blank" rel="noopener noreferrer" className="text-primary/80 hover:text-primary transition-colors">
-                        <TikTokIcon className="h-6 w-6" />
-                        <span className="sr-only">TikTok</span>
-                    </a>
-                    <a href="https://www.snapchat.com/add/xvibarber" target="_blank" rel="noopener noreferrer" className="text-primary/80 hover:text-primary transition-colors">
-                        <SnapchatIcon className="h-6 w-6" />
-                        <span className="sr-only">Snapchat</span>
-                    </a>
-                </div>
+          
+          <div>
+            <h3 className="text-lg font-semibold font-headline text-primary">Nous suivre</h3>
+            <div className="flex items-center gap-6 mt-4">
+                <a href="https://www.instagram.com/xvicut/" target="_blank" rel="noopener noreferrer" className="text-primary/80 hover:text-primary transition-all duration-300 transform hover:scale-110">
+                    <Instagram className="h-10 w-10" />
+                    <span className="sr-only">Instagram</span>
+                </a>
+                <a href="https://www.tiktok.com/@xvibarber62" target="_blank" rel="noopener noreferrer" className="text-primary/80 hover:text-primary transition-all duration-300 transform hover:scale-110">
+                    <TikTokIcon className="h-10 w-10" />
+                    <span className="sr-only">TikTok</span>
+                </a>
+                <a href="https://www.snapchat.com/add/xvibarber" target="_blank" rel="noopener noreferrer" className="text-primary/80 hover:text-primary transition-all duration-300 transform hover:scale-110">
+                    <SnapchatIcon className="h-10 w-10" />
+                    <span className="sr-only">Snapchat</span>
+                </a>
             </div>
+          </div>
+        </div>
+        <div className="mt-16 pt-8 border-t border-primary/10 flex justify-center items-center text-primary/80 text-sm">
+           <p className="text-center">&copy; {new Date().getFullYear()} {BUSINESS_INFO.name}. Tous droits réservés.</p>
         </div>
       </div>
     </footer>
