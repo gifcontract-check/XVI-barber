@@ -1,3 +1,4 @@
+
 import { Heading } from "@/components/ui/heading";
 import { SERVICES } from "@/lib/constants";
 import { Button } from "../ui/button";
@@ -19,7 +20,6 @@ export function Services() {
                 <h3 className="text-2xl font-bold font-headline text-primary">{service.title}</h3>
                 <p className="text-muted-foreground mt-2">{service.description}</p>
               </div>
-              <p className="text-3xl font-bold text-foreground mt-6">{service.price}</p>
             </div>
           ))}
         </div>

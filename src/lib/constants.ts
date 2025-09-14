@@ -1,3 +1,4 @@
+
 export const BUSINESS_INFO = {
   name: "XVI BARBER LENS",
   address: "38 Rue de la Paix, 62300 Lens",
@@ -8,6 +9,8 @@ export const BUSINESS_INFO = {
   booking_url: "https://www.planity.com/xvi-barber-62300-lens",
   socials: [
     { name: 'Instagram', url: 'https://www.instagram.com/xvicut/' },
+    { name: 'TikTok', url: 'https://www.tiktok.com/@xvibarber62' },
+    { name: 'Snapchat', url: 'https://www.snapchat.com/add/xvibarber' },
   ],
 };
 
@@ -19,34 +22,40 @@ export const NAV_LINKS = [
 
 export const SERVICES = [
   {
-    title: "Coupe de Cheveux",
+    title: "Coupe",
     description: "Une coupe précise et stylée, adaptée à votre visage et à vos envies.",
-    price: "25€",
   },
   {
-    title: "Taille de Barbe",
-    description: "Taille, contour et soin pour une barbe impeccable et soignée.",
-    price: "15€",
+    title: "Coupe + Barbe",
+    description: "Le combo parfait pour un style impeccable de la tête aux pieds.",
   },
   {
-    title: "Rasage Traditionnel",
-    description: "L'expérience authentique du rasage à l'ancienne, avec serviette chaude.",
-    price: "20€",
+    title: "Barbe",
+    description: "Taille, contour et soin pour une barbe parfaitement entretenue.",
   },
   {
-    title: "Soin du Visage",
+    title: "Barbe avec soin profil",
+    description: "Un soin complet pour votre barbe avec un traçage des contours pour un profil net.",
+  },
+  {
+    title: "Soin Profond",
     description: "Nettoyage en profondeur, hydratation et relaxation pour une peau saine.",
-    price: "30€",
   },
   {
-    title: "Pack 'Le XVI'",
-    description: "L'expérience complète : coupe de cheveux, taille de barbe et soin du visage.",
-    price: "60€",
+    title: "XVI Premium",
+    description: "L'expérience de base XVI pour un soin de qualité supérieure.",
+  },
+  {
+    title: "XVI Prestige",
+    description: "L'expérience ultime : coupe, barbe, et soins pour un moment de luxe.",
   },
   {
     title: "Coupe Enfant",
     description: "Une coupe adaptée pour les plus jeunes, avec patience et savoir-faire.",
-    price: "18€",
+  },
+  {
+    title: "XVI Pain",
+    description: "Services de coloration et design pour une touche d'originalité.",
   },
 ];
 
